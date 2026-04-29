@@ -141,19 +141,25 @@ QProgressBar::chunk {
 }
 
 QScrollBar:vertical {
-    background-color: #0f0f1a;
-    width: 12px;
-    border: 1px solid #1a1a2e;
+    background-color: transparent;
+    width: 8px;
+    border: none;
+    margin: 0px;
 }
 
 QScrollBar::handle:vertical {
-    background-color: #1a1a2e;
-    border-radius: 5px;
-    min-height: 20px;
+    background-color: #252540;
+    border-radius: 4px;
+    min-height: 30px;
+    margin: 2px;
 }
 
 QScrollBar::handle:vertical:hover {
     background-color: #00d4ff;
+}
+
+QScrollBar::handle:vertical:pressed {
+    background-color: #00b3cc;
 }
 
 QScrollBar::add-line:vertical, QScrollBar::sub-line:vertical {
@@ -161,19 +167,25 @@ QScrollBar::add-line:vertical, QScrollBar::sub-line:vertical {
 }
 
 QScrollBar:horizontal {
-    background-color: #0f0f1a;
-    height: 12px;
-    border: 1px solid #1a1a2e;
+    background-color: transparent;
+    height: 8px;
+    border: none;
+    margin: 0px;
 }
 
 QScrollBar::handle:horizontal {
-    background-color: #1a1a2e;
-    border-radius: 5px;
-    min-width: 20px;
+    background-color: #252540;
+    border-radius: 4px;
+    min-width: 30px;
+    margin: 2px;
 }
 
 QScrollBar::handle:horizontal:hover {
     background-color: #00d4ff;
+}
+
+QScrollBar::handle:horizontal:pressed {
+    background-color: #00b3cc;
 }
 
 QScrollBar::add-line:horizontal, QScrollBar::sub-line:horizontal {

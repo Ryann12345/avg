@@ -344,7 +344,7 @@ class MainWindow(QMainWindow):
         self.map_view = MapViewPanel(self.map, self.robot_manager)
         center_splitter.addWidget(self.map_view)
         
-        center_splitter.setSizes([350, 700])
+        center_splitter.setSizes([320, 700])
         
         right_splitter = QSplitter(Qt.Orientation.Vertical)
         right_splitter.setStyleSheet("""
@@ -359,7 +359,7 @@ class MainWindow(QMainWindow):
         self.robot_panel = RobotStatusPanel(self.robot_manager)
         right_splitter.addWidget(self.robot_panel)
         
-        right_splitter.setSizes([300, 300])
+        right_splitter.setSizes([380, 320])
         
         main_layout.addWidget(center_splitter)
         main_layout.addWidget(right_splitter)

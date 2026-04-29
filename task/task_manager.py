@@ -97,11 +97,19 @@ class Task:
 
     @classmethod
     def from_dict(cls, data: dict) -> 'Task':
+        pickup_pos = data.get('pickup_position')
+        if isinstance(pickup_pos, list):
+            pickup_pos = tuple(pickup_pos)
+        
+        delivery_pos = data.get('delivery_position')
+        if isinstance(delivery_pos, list):
+            delivery_pos = tuple(delivery_pos)
+        
         task = cls(
             task_id=data.get('id', 0),
             task_type=TaskType(data.get('type', 'transport')),
-            pickup_position=data.get('pickup_position'),
-            delivery_position=data.get('delivery_position'),
+            pickup_position=pickup_pos,
+            delivery_position=delivery_pos,
             priority=data.get('priority', 0),
             description=data.get('description', '')
         )

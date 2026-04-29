@@ -41,6 +41,11 @@ class AStarPathfinder:
         end: Tuple[int, int],
         avoid_positions: Optional[List[Tuple[int, int]]] = None
     ) -> Optional[List[Tuple[int, int]]]:
+        if isinstance(start, list):
+            start = tuple(start)
+        if isinstance(end, list):
+            end = tuple(end)
+        
         cache_key = (start, end)
         if cache_key in self.path_cache:
             return self.path_cache[cache_key][:]

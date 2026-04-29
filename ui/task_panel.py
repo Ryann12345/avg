@@ -103,13 +103,15 @@ class TaskQueuePanel(QWidget):
         header.setSectionResizeMode(0, QHeaderView.ResizeMode.Fixed)
         header.setSectionResizeMode(1, QHeaderView.ResizeMode.Fixed)
         header.setSectionResizeMode(2, QHeaderView.ResizeMode.Fixed)
-        header.setSectionResizeMode(3, QHeaderView.ResizeMode.Stretch)
-        header.setSectionResizeMode(4, QHeaderView.ResizeMode.Stretch)
+        header.setSectionResizeMode(3, QHeaderView.ResizeMode.Fixed)
+        header.setSectionResizeMode(4, QHeaderView.ResizeMode.Fixed)
         header.setSectionResizeMode(5, QHeaderView.ResizeMode.Fixed)
         
         self.task_table.setColumnWidth(0, 40)
         self.task_table.setColumnWidth(1, 50)
         self.task_table.setColumnWidth(2, 60)
+        self.task_table.setColumnWidth(3, 85)
+        self.task_table.setColumnWidth(4, 85)
         self.task_table.setColumnWidth(5, 50)
         
         self.task_table.setAlternatingRowColors(True)
